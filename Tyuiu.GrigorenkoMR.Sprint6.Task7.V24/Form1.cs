@@ -21,7 +21,7 @@ namespace Tyuiu.GrigorenkoMR.Sprint6.Task7.V24
             if (openFileDialogTask.ShowDialog() == DialogResult.OK)
             {
                 path = openFileDialogTask.FileName;
-                int[,] matrix = ds.LoadMatrix(path);
+                int[,] matrix = ds.ReadSourceMatrix(path);
                 DisplayMatrix(matrix, dataGridViewIn);
                 dataGridViewOut.Rows.Clear();
                 dataGridViewOut.Columns.Clear();

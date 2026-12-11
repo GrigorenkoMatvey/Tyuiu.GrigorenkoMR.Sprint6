@@ -6,10 +6,8 @@ namespace Tyuiu.GrigorenkoMR.Sprint6.Task7.V24.Test
     [TestClass]
     public class DataServiceTest
     {
-        [TestMethod]
-        public void ValidGetMatrix()
+        private string CreateInputFile()
         {
-            DataService ds = new DataService();
             string tempPath = Path.GetTempFileName();
             File.WriteAllLines(tempPath, new string[]
             {
@@ -24,9 +22,11 @@ namespace Tyuiu.GrigorenkoMR.Sprint6.Task7.V24.Test
                 "-1;-12;-5;10;18;13;9;3;-8;16",
                 "9;-20;-12;9;15;-1;3;-11;6;-4"
             });
+            return tempPath;
+        }
 
-            int[,] res = ds.GetMatrix(tempPath);
-
+        private void CheckResult(int[,] res)
+        {
             Assert.AreEqual(10, res.GetLength(0));
             Assert.AreEqual(10, res.GetLength(1));
             Assert.AreEqual(-19, res[0, 0]);
@@ -46,6 +46,28 @@ namespace Tyuiu.GrigorenkoMR.Sprint6.Task7.V24.Test
             Assert.AreEqual(16, res[2, 3]);
             Assert.AreEqual(6, res[9, 8]);
             Assert.AreEqual(-4, res[9, 9]);
+        }
+
+        [TestMethod]
+        public void ValidLoadMatrix()
+        {
+            DataService ds = new DataService();
+            string tempPath = CreateInputFile();
+
+            int[,] res = ds.LoadMatrix(tempPath);
+            CheckResult(res);
+
+            File.Delete(tempPath);
+        }
+
+        [TestMethod]
+        public void ValidGetMatrix()
+        {
+            DataService ds = new DataService();
+            string tempPath = CreateInputFile();
+
+            int[,] res = ds.GetMatrix(tempPath);
+            CheckResult(res);
 
             File.Delete(tempPath);
         }
