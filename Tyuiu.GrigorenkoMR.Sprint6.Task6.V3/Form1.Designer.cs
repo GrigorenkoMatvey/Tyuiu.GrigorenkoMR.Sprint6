@@ -17,9 +17,9 @@
         {
             textBoxCondition = new TextBox();
             groupBoxInput = new GroupBox();
-            textBoxInput = new TextBox();
+            textBoxIn = new TextBox();
             groupBoxOutput = new GroupBox();
-            textBoxOutput = new TextBox();
+            textBoxOut = new TextBox();
             buttonOpenFile = new Button();
             buttonHelp = new Button();
             buttonDone = new Button();
@@ -42,7 +42,7 @@
             // 
             // groupBoxInput
             // 
-            groupBoxInput.Controls.Add(textBoxInput);
+            groupBoxInput.Controls.Add(textBoxIn);
             groupBoxInput.Location = new Point(20, 130);
             groupBoxInput.Name = "groupBoxInput";
             groupBoxInput.Size = new Size(430, 250);
@@ -50,21 +50,21 @@
             groupBoxInput.TabStop = false;
             groupBoxInput.Text = "Исходный файл";
             // 
-            // textBoxInput
+            // textBoxIn
             // 
-            textBoxInput.Font = new Font("Consolas", 9F);
-            textBoxInput.Location = new Point(15, 25);
-            textBoxInput.Multiline = true;
-            textBoxInput.Name = "textBoxInput";
-            textBoxInput.ReadOnly = true;
-            textBoxInput.ScrollBars = ScrollBars.Vertical;
-            textBoxInput.Size = new Size(400, 210);
-            textBoxInput.TabIndex = 0;
-            textBoxInput.WordWrap = false;
+            textBoxIn.Font = new Font("Consolas", 9F);
+            textBoxIn.Location = new Point(15, 25);
+            textBoxIn.Multiline = true;
+            textBoxIn.Name = "textBoxIn";
+            textBoxIn.ReadOnly = true;
+            textBoxIn.ScrollBars = ScrollBars.Vertical;
+            textBoxIn.Size = new Size(400, 210);
+            textBoxIn.TabIndex = 0;
+            textBoxIn.WordWrap = false;
             // 
             // groupBoxOutput
             // 
-            groupBoxOutput.Controls.Add(textBoxOutput);
+            groupBoxOutput.Controls.Add(textBoxOut);
             groupBoxOutput.Location = new Point(465, 130);
             groupBoxOutput.Name = "groupBoxOutput";
             groupBoxOutput.Size = new Size(415, 250);
@@ -72,17 +72,17 @@
             groupBoxOutput.TabStop = false;
             groupBoxOutput.Text = "Результат";
             // 
-            // textBoxOutput
+            // textBoxOut
             // 
-            textBoxOutput.Font = new Font("Consolas", 9F);
-            textBoxOutput.Location = new Point(15, 25);
-            textBoxOutput.Multiline = true;
-            textBoxOutput.Name = "textBoxOutput";
-            textBoxOutput.ReadOnly = true;
-            textBoxOutput.ScrollBars = ScrollBars.Vertical;
-            textBoxOutput.Size = new Size(385, 210);
-            textBoxOutput.TabIndex = 0;
-            textBoxOutput.WordWrap = false;
+            textBoxOut.Font = new Font("Consolas", 9F);
+            textBoxOut.Location = new Point(15, 25);
+            textBoxOut.Multiline = true;
+            textBoxOut.Name = "textBoxOut";
+            textBoxOut.ReadOnly = true;
+            textBoxOut.ScrollBars = ScrollBars.Vertical;
+            textBoxOut.Size = new Size(385, 210);
+            textBoxOut.TabIndex = 0;
+            textBoxOut.WordWrap = false;
             // 
             // buttonOpenFile
             // 
@@ -143,9 +143,9 @@
 
         private TextBox textBoxCondition;
         private GroupBox groupBoxInput;
-        private TextBox textBoxInput;
+        private TextBox textBoxIn;
         private GroupBox groupBoxOutput;
-        private TextBox textBoxOutput;
+        private TextBox textBoxOut;
         private Button buttonOpenFile;
         private Button buttonHelp;
         private Button buttonDone;

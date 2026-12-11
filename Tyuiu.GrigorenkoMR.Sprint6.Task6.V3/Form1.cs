@@ -19,15 +19,15 @@ namespace Tyuiu.GrigorenkoMR.Sprint6.Task6.V3
             if (openFileDialogTask.ShowDialog() == DialogResult.OK)
             {
                 path = openFileDialogTask.FileName;
-                textBoxInput.Text = File.ReadAllText(path);
-                textBoxOutput.Text = "";
+                textBoxIn.Text = File.ReadAllText(path);
+                textBoxOut.Text = "";
                 buttonDone.Enabled = true;
             }
         }
 
         private void buttonDone_Click(object sender, EventArgs e)
         {
-            textBoxOutput.Text = ds.CollectTextFromFile(path);
+            textBoxOut.Text = ds.CollectTextFromFile(path);
         }
 
         private void buttonHelp_Click(object sender, EventArgs e)
